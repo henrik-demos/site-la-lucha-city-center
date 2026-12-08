@@ -1,0 +1,21 @@
+---
+// Poster headline: huge condensed wood-type. `kicker` is a short poster line, used sparingly.
+interface Props { kicker?: string; tone?: 'red' | 'green' | 'ink'; id?: string; as?: 'h2' | 'h3'; small?: boolean }
+const { kicker, tone = 'green', id, as: Tag = 'h2', small = false } = Astro.props;
+---
+<div class="sh">
+  {kicker && <p class="kicker">{kicker}</p>}
+  <Tag id={id} class:list={['title', `tone-${tone}`, small && 'small']}><slot /></Tag>
+</div>
+<style>
+  .sh { text-align: center; }
+  .kicker { font: 700 var(--fs-sm)/1 var(--font-display); font-stretch: 130%; color: var(--color-muted); margin-bottom: var(--sp-2); }
+  .title {
+    font: 900 var(--fs-display)/.85 var(--font-display); font-stretch: 62%;
+    text-transform: uppercase; letter-spacing: -.005em; text-wrap: balance;
+  }
+  .small { font-size: clamp(48px, 13vw, 96px); }
+  .tone-red { color: var(--color-red); }
+  .tone-green { color: var(--color-green); text-shadow: 2px 2px 0 var(--color-red); }
+  .tone-ink { color: var(--color-ink); }
+</style>

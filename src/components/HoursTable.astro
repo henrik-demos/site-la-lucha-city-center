@@ -1,0 +1,23 @@
+---
+// Full week, one row per day as published; today gets .today from HoursStatus.
+import facts, { DAY_INDEX_OF } from '../lib/facts';
+const fmt = (s: string) => s;
+---
+<table class="hours">
+  <caption class="sr-only">Öffnungszeiten</caption>
+  <tbody>
+    {facts.hours.table.map((r) => (
+      <tr data-days={String(DAY_INDEX_OF[r.day])}>
+        <th scope="row">{r.day}</th>
+        <td>{fmt(r.open)}–{fmt(r.close)} Uhr</td>
+      </tr>
+    ))}
+  </tbody>
+</table>
+<style>
+  .hours { width: 100%; border-collapse: collapse; border-top: var(--rule); font-variant-numeric: tabular-nums; }
+  tr { border-bottom: var(--hair); }
+  th, td { padding: var(--sp-3) var(--sp-2); text-align: left; font: 700 var(--fs-lg)/1.2 var(--font-display); font-stretch: 80%; }
+  td { text-align: right; font-weight: 600; }
+  tr.today { background: var(--color-ink); color: var(--color-paper); }
+</style>

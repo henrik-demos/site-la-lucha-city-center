@@ -1,0 +1,21 @@
+---
+// One button style for all actions. "accent" = the main action (reservieren), red.
+interface Props { href: string; variant?: 'accent' | 'plain' | 'ink'; external?: boolean; class?: string }
+const { href, variant = 'plain', external = false, class: cls = '' } = Astro.props;
+---
+<a class:list={['btn', `btn-${variant}`, cls]} href={href} {...(external ? { rel: 'noopener', target: '_blank' } : {})}><slot /></a>
+<style>
+  .btn {
+    display: flex; align-items: center; justify-content: center; gap: var(--sp-2);
+    min-height: 54px; padding: var(--sp-2) var(--sp-3);
+    text-decoration: none; text-align: center;
+    font: 800 19px/1.05 var(--font-display); font-stretch: 80%;
+    border: var(--rule);
+    transition: transform var(--dur-fast);
+  }
+  .btn-plain { background: var(--color-paper); color: var(--color-ink); }
+  .btn-accent { background: var(--color-red); color: var(--color-on-accent); border-color: var(--color-red); }
+  .btn-ink { background: var(--color-ink); color: var(--color-paper); }
+  .btn:active { transform: translate(2px, 2px); }
+  @media (prefers-reduced-motion: reduce) { .btn { transition: none; } .btn:active { transform: none; } }
+</style>

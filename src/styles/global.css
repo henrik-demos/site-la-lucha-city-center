@@ -1,0 +1,76 @@
+@import "tailwindcss";
+@import "@fontsource-variable/anybody/standard.css";
+@import "@fontsource/zilla-slab/400.css";
+@import "@fontsource/zilla-slab/500.css";
+@import "@fontsource/zilla-slab/700.css";
+
+/* Design tokens: the only place for colours, type, spacing, borders, motion.
+   Idea: the site is a lucha libre fight poster (cartel) printed on paper. */
+@theme {
+  --color-paper: #F2E7CF;
+  --color-paper-deep: #E9DBBC;
+  --color-ink: #161210;
+  --color-muted: #4A3F37;
+  --color-red: #D81E16;
+  --color-green: #12873A;
+  --color-pink: #E0347E;
+  --color-on-accent: #FFFFFF;
+
+  --font-display: "Anybody Variable", "Arial Narrow", sans-serif;
+  --font-text: "Zilla Slab", Georgia, serif;
+}
+
+:root {
+  /* type scale (px on the phone) */
+  --fs-xs: 13px;
+  --fs-sm: 15px;
+  --fs-body: 17px;
+  --fs-lg: 21px;
+  --fs-xl: 30px;
+  --fs-display: clamp(64px, 20vw, 112px);
+  --fs-hero: clamp(84px, 25vw, 150px);
+
+  /* widths of the variable display face */
+  --wd-narrow: 56%;
+  --wd-cond: 72%;
+  --wd-mid: 92%;
+  --wd-wide: 128%;
+
+  /* spacing scale */
+  --sp-1: 4px;
+  --sp-2: 8px;
+  --sp-3: 12px;
+  --sp-4: 16px;
+  --sp-5: 24px;
+  --sp-6: 32px;
+  --sp-7: 48px;
+  --sp-8: 72px;
+  --sp-9: 96px;
+
+  /* one rule weight, one hairline, one offset print shadow, no radius */
+  --rule: 3px solid var(--color-ink);
+  --hair: 1px solid rgb(22 18 16 / 0.28);
+  --offset: 8px 8px 0 var(--color-pink);
+
+  --dur-fast: 120ms;
+  --dur-slow: 500ms;
+
+  --measure: 720px;
+}
+
+@layer base {
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    background-color: var(--color-paper);
+    color: var(--color-ink);
+    font: 400 var(--fs-body)/1.55 var(--font-text);
+    /* faint paper grain, inline SVG, no request */
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .3  0 0 0 0 .22  0 0 0 0 .12  0 0 0 .07 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+  }
+  img { display: block; max-width: 100%; height: auto; }
+  a { color: inherit; }
+  :focus-visible { outline: 3px solid var(--color-pink); outline-offset: 3px; }
+  [id] { scroll-margin-top: var(--sp-4); }
+}
+
+.wrap { max-width: var(--measure); margin-inline: auto; padding-inline: 20px; }

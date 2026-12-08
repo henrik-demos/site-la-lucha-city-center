@@ -1,0 +1,16 @@
+---
+// Their photo in a thick ink frame with the pink off-register print shadow.
+import { Image } from 'astro:assets';
+import type { ImageMetadata } from 'astro';
+interface Props { src: ImageMetadata; alt: string; ratio?: string; position?: string; eager?: boolean; widths?: number[] }
+const { src, alt, ratio = '16/9', position = '50% 50%', eager = false } = Astro.props;
+---
+<figure class="frame" style={`--ratio:${ratio};--pos:${position}`}>
+  <Image src={src} alt={alt} widths={[480, 800, 1200]} sizes="(min-width: 760px) 720px, 100vw"
+    loading={eager ? 'eager' : 'lazy'} fetchpriority={eager ? 'high' : 'auto'} format="webp" quality={78} />
+  <slot />
+</figure>
+<style>
+  .frame { position: relative; border: 5px solid var(--color-ink); box-shadow: var(--offset); aspect-ratio: var(--ratio); background: #2a1a14; margin: 0 8px 0 0; }
+  .frame :global(img) { width: 100%; height: 100%; object-fit: cover; object-position: var(--pos); }
+</style>

@@ -1,0 +1,27 @@
+---
+interface Props { name: string; desc?: string; price: string; tags?: string[] }
+const { name: raw, desc, price, tags = [] } = Astro.props;
+// keep "0,33 l" / "2 cl" together
+const name = raw.replace(/ (l|cl)$/, '\u00a0$1');
+---
+<li class="item">
+  <div class="row">
+    <h4>{name}{tags.map((t) => <span class="tag">{t}</span>)}</h4>
+    <span class="lead" aria-hidden="true"></span>
+    <span class="price">{price}&nbsp;€</span>
+  </div>
+  {desc && <p>{desc}</p>}
+</li>
+<style>
+  .item { padding: var(--sp-4) 0 15px; border-bottom: var(--hair); break-inside: avoid; }
+  .row { display: flex; align-items: baseline; gap: var(--sp-2); }
+  h4 { font: 800 var(--fs-lg)/1.15 var(--font-display); font-stretch: 88%; }
+  .lead { flex: 1; min-width: 12px; border-bottom: 2px dotted rgb(22 18 16 / .45); transform: translateY(-4px); }
+  .price { font: 800 var(--fs-lg)/1 var(--font-display); font-stretch: 88%; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  p { margin-top: var(--sp-1); font-size: 16px; line-height: 1.5; color: var(--color-muted); max-width: 56ch; }
+  .tag {
+    display: inline-block; margin-left: 6px; vertical-align: 3px;
+    font: 700 13px/1 var(--font-display); font-stretch: 100%; text-transform: none;
+    color: var(--color-ink); border: 2px solid var(--color-green); padding: 3px 5px 2px;
+  }
+</style>

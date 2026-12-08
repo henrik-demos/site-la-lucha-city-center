@@ -1,0 +1,458 @@
+{
+  "name": {
+    "value": "La Lucha Taqueria & Cantina – Nürnberg City Center",
+    "short": "La Lucha",
+    "source": "website:https://taqueriacantinalalucha.com/index.php/nurnberg-city-centre/"
+  },
+  "tagline": {
+    "value": "Ihr mexikanischer Abend beginnt hier.",
+    "alt": [
+      "Authentic Mexican",
+      "Wir sind authentisch zur Abwechslung!",
+      "Bei uns findet man kein „Tex-Mex“."
+    ],
+    "source": "website:https://taqueriacantinalalucha.com/index.php/nurnberg-city-centre/; menu PDF; website:/about-us/"
+  },
+  "description": {
+    "value": "In der Adlerstraße 20, mitten in der Nürnberger Altstadt – Restaurant und Bar zugleich.",
+    "source": "website:https://taqueriacantinalalucha.com/index.php/nurnberg-city-centre/ (EN: 'Located at Adlerstraße 20, in the heart of downtown Nürnberg, La Lucha is both a restaurant and a bar.')"
+  },
+  "address": {
+    "value": "Adlerstraße 20, 90403 Nürnberg",
+    "source": "website:https://taqueriacantinalalucha.com/index.php/nurnberg-city-centre/",
+    "note": "OSM node/792651546 says Adlerstraße 18; specials page says 18–20; website start page wins"
+  },
+  "geo": {
+    "lat": 49.45198,
+    "lng": 11.07611,
+    "source": "website: Google-Maps-Link"
+  },
+  "mapsLink": {
+    "value": "https://www.google.com/maps/place/Taqueria+Cantina+la+Lucha+city/@49.45198,11.07611,17z",
+    "source": "website:https://taqueriacantinalalucha.com/index.php/nurnberg-city-centre/"
+  },
+  "phone": {
+    "value": "+49 911 66943558",
+    "display": "0911 66943558",
+    "source": "website:https://taqueriacantinalalucha.com/index.php/nurnberg-city-centre/; osm:node/792651546 (same)"
+  },
+  "email": {
+    "value": "nbgcity@taqueriacantinalalucha.com",
+    "source": "website:https://taqueriacantinalalucha.com/index.php/nurnberg-city-centre/"
+  },
+  "whatsappReservation": {
+    "value": "https://wa.me/4991166943558",
+    "source": "website:https://taqueriacantinalalucha.com/index.php/nurnberg-city-centre/"
+  },
+  "onlineOrder": {
+    "value": "https://eat.allo.restaurant/restaurant/la-lucha",
+    "source": "website:https://taqueriacantinalalucha.com/index.php/nurnberg-city-centre/"
+  },
+  "shop": {
+    "value": "https://www.laluchastore.com/",
+    "text": "Taco Kits für Zuhause, Versand innerhalb Deutschlands",
+    "source": "menu PDF; website:/history/"
+  },
+  "instagram": {
+    "value": "https://www.instagram.com/laluchacitynbg/",
+    "source": "website:https://taqueriacantinalalucha.com/index.php/nurnberg-city-centre/"
+  },
+  "facebook": {
+    "value": "https://www.facebook.com/taqueriacantinalalucha/",
+    "source": "website:https://taqueriacantinalalucha.com/index.php/nurnberg-city-centre/"
+  },
+  "hours": {
+    "raw": "Montag 17:00–22:30; Dienstag 17:00–22:30; Mittwoch 17:00–22:30; Donnerstag 17:00–22:30; Freitag 17:00–00:30; Samstag 14:00–00:30; Sonntag 16:00–21:00",
+    "source": "website:https://taqueriacantinalalucha.com/index.php/nurnberg-city-centre/ (Öffnungszeiten-Block); OSM has none",
+    "table": [
+      {
+        "day": "Montag",
+        "open": "17:00",
+        "close": "22:30"
+      },
+      {
+        "day": "Dienstag",
+        "open": "17:00",
+        "close": "22:30"
+      },
+      {
+        "day": "Mittwoch",
+        "open": "17:00",
+        "close": "22:30"
+      },
+      {
+        "day": "Donnerstag",
+        "open": "17:00",
+        "close": "22:30"
+      },
+      {
+        "day": "Freitag",
+        "open": "17:00",
+        "close": "00:30"
+      },
+      {
+        "day": "Samstag",
+        "open": "14:00",
+        "close": "00:30"
+      },
+      {
+        "day": "Sonntag",
+        "open": "16:00",
+        "close": "21:00"
+      }
+    ]
+  },
+  "happyHour": {
+    "value": "Alle Margaritas 8,90 € – Montag bis Donnerstag 20:30–21:30, Freitag und Samstag 21:30–22:30",
+    "source": "website:https://taqueriacantinalalucha.com/index.php/nurnberg-city-centre/ (slider + Aktionsbilder)"
+  },
+  "specialOfTheDay": {
+    "value": "Fragt unser Team nach den heutigen Specials (Essen und Drinks).",
+    "source": "website:/nurnberg-city-centre/specials/"
+  },
+  "cuisine": {
+    "value": "mexikanisch, authentisch, kein Tex-Mex; Tacos, Burritos, Mezcal & Margaritas",
+    "source": "website:/about-us/; menu PDF; osm:node/792651546"
+  },
+  "story": {
+    "value": [
+      "2016: erste La Lucha Taquería – die erste authentische mexikanische Taquería in Nürnberg",
+      "2020: Onlineshop mit Taco Kits (laluchastore.com)",
+      "2022: erstes Franchise",
+      "2023: Eröffnung in der Nürnberger Innenstadt"
+    ],
+    "source": "website:/history/"
+  },
+  "badge": {
+    "value": "Logo des Consejo Mundial del Taco (CMT) auf der Karte",
+    "source": "menu PDF",
+    "note": "meaning not explained by them; do not claim an award"
+  },
+  "testimonials": {
+    "source": "website:https://taqueriacantinalalucha.com/index.php/nurnberg-city-centre/ (Trustindex-Widget 'Das sagen unsere Gäste', Google-Bewertungen)",
+    "items": [
+      {
+        "author": "Juan Moreno",
+        "quote": "BEST TACOS IN GERMANY. I am from Mexico and i can truly say that these are the most authentic and delicious tacos i have tried abroad."
+      },
+      {
+        "author": "Daniela Cuevas",
+        "quote": "The food, the music and the service (above all) reminds me of my Mexico 🇲🇽."
+      },
+      {
+        "author": "Nicole Gonzalez",
+        "quote": "I suggest booking a reservation beforehand, as the space is not huge and can be full. I strongly recommend the enchiladas - they were delicious! Their margaritas were also well-made."
+      }
+    ]
+  },
+  "menu": {
+    "source": "website: https://taqueriacantinalalucha.com/wp-content/uploads/2024/01/menu-city.pdf (PDF erstellt 03.02.2025)",
+    "note": "Preise laut Karte (Stand 02/2025); Henrik hat die Preise nicht bestätigt",
+    "sections": [
+      {
+        "name": "Tacos",
+        "note": "Je 4 Mais-Tortillas. Mit hausgemachten Tortillas +1,00 €.",
+        "items": [
+          {
+            "name": "Taco Mix",
+            "desc": "4 verschiedene Tacos: Pollo, Carnitas, Barbacoa, Nopales, Cochinita Pibil. Mit Käse +1,50 €.",
+            "price": "14,50"
+          },
+          {
+            "name": "Barbacoa",
+            "desc": "Langsam geschmortes, zerpflücktes Rindfleisch, besonders zart und saftig",
+            "price": "15,90"
+          },
+          {
+            "name": "Cochinita Pibil",
+            "desc": "Ein Rezept der Maya-Kultur: zerpflücktes Schweinefleisch mit traditionellen Gewürzen und Bohnen",
+            "price": "14,50"
+          },
+          {
+            "name": "Carnitas",
+            "desc": "Langsam geschmorter Schweinebauch (8 Std.) mit frischen Zwiebeln, Koriander, Limette",
+            "price": "15,90"
+          },
+          {
+            "name": "Nopales",
+            "desc": "Junge Blätter des Feigenkaktus aus Mexiko, mit Hirtenkäse (vegan möglich)",
+            "price": "14,50",
+            "tags": [
+              "vegetarisch"
+            ]
+          },
+          {
+            "name": "Pollo",
+            "desc": "Hähnchen mit Guacamole, Zwiebeln und Koriander",
+            "price": "15,50"
+          },
+          {
+            "name": "Baja Shrimp",
+            "desc": "Panierte Garnelen, Rotkohl mit cremiger, rauchiger Baja-Sauce und frischem Pico de Gallo",
+            "price": "16,50"
+          },
+          {
+            "name": "Vegan Alambre",
+            "desc": "Champignons, Nopales oder Hibiskus mit Paprika, Zwiebeln, Guacamole und veganem Käse",
+            "price": "17,50",
+            "tags": [
+              "vegan"
+            ]
+          },
+          {
+            "name": "Jamaica",
+            "desc": "Hibiskusblätter mit Guacamole, Bohnen und Frischkäse",
+            "price": "15,50",
+            "tags": [
+              "vegetarisch"
+            ]
+          },
+          {
+            "name": "Alambre",
+            "desc": "Gegrilltes Rindfleisch mit Paprika, Zwiebeln, Guacamole und Käse",
+            "price": "18,00"
+          }
+        ]
+      },
+      {
+        "name": "Burritos",
+        "note": "1 Weizenmehl-Tortilla (30 cm) mit Bohnen, Guacamole, Reis und Käse",
+        "items": [
+          {
+            "name": "Barbacoa",
+            "desc": "Langsam geschmortes, zerpflücktes Rindfleisch",
+            "price": "16,90"
+          },
+          {
+            "name": "Cochinita Pibil",
+            "desc": "Maya-Rezept: Schweinefleisch mit mexikanischen Gewürzen und Bohnen",
+            "price": "15,90"
+          },
+          {
+            "name": "Carnitas",
+            "desc": "Schweinebauch, 8 Std. geschmort, mit Zwiebeln, Koriander, Limette",
+            "price": "17,00"
+          },
+          {
+            "name": "Nopales",
+            "desc": "Feigenkaktus mit Hirtenkäse (vegan möglich)",
+            "price": "15,90",
+            "tags": [
+              "vegetarisch"
+            ]
+          },
+          {
+            "name": "Vegan Alambre",
+            "desc": "Champignons, Nopales oder Hibiskus mit Paprika, Zwiebeln, Guacamole, veganem Käse",
+            "price": "18,50",
+            "tags": [
+              "vegan"
+            ]
+          },
+          {
+            "name": "Alambre",
+            "desc": "Gegrilltes Rindfleisch mit Paprika und Zwiebeln",
+            "price": "19,00"
+          },
+          {
+            "name": "Pollo",
+            "desc": "Hähnchen mit Guacamole, Zwiebeln und Koriander",
+            "price": "16,90"
+          }
+        ]
+      },
+      {
+        "name": "Vorspeisen & mehr",
+        "items": [
+          {
+            "name": "Guacamole mit Tortilla Chips",
+            "desc": "+1,50 € mit Käse",
+            "price": "8,50",
+            "tags": [
+              "vegan"
+            ]
+          },
+          {
+            "name": "Tortilla Chips",
+            "desc": "",
+            "price": "5,50",
+            "tags": [
+              "vegan"
+            ]
+          },
+          {
+            "name": "Nachos mit Käse",
+            "desc": "Nachos mit Käse und Bohnen – wahlweise mit Pastor, Cochinita Pibil oder Nopales",
+            "price": "14,50"
+          },
+          {
+            "name": "Choriqueso",
+            "desc": "Chorizo mit Käse und 4 Tortillas",
+            "price": "11,50"
+          },
+          {
+            "name": "Quesadillas",
+            "desc": "4 Tortillas mit geschmolzenem Käse",
+            "price": "8,00",
+            "tags": [
+              "vegetarisch"
+            ]
+          },
+          {
+            "name": "Panierte Jalapeños",
+            "desc": "Mit geschmolzenem Käse gefüllt. 6 Stück 7,50 €, 12 Stück 13,90 €.",
+            "price": "ab 7,50",
+            "tags": [
+              "vegetarisch"
+            ]
+          },
+          {
+            "name": "Tostadas (3 Stück)",
+            "desc": "Knusprige Mais-Tortillas mit Hähnchen, Sour Cream, Guacamole, Käse, Salat und Zwiebeln – oder mit Nopales (vegan)",
+            "price": "16,50"
+          },
+          {
+            "name": "Chilaquiles",
+            "desc": "Tortilla Chips in grüner Salsa mit Hirtenkäse, Koriander, Zwiebeln, Sour Cream – mit Huhn, Rind, Chorizo oder Nopales",
+            "price": "17,50"
+          },
+          {
+            "name": "Enchiladas",
+            "desc": "4 gefüllte Tortillas mit Hähnchen oder Nopales in grüner Tomaten- oder Bohnensalsa, mit Sour Cream, Käse und Zwiebeln",
+            "price": "17,50"
+          },
+          {
+            "name": "Postre",
+            "desc": "Choko-Lava-Cake oder Churros mit Schokolade",
+            "price": "5,00"
+          }
+        ]
+      },
+      {
+        "name": "Drinks",
+        "items": [
+          {
+            "name": "Margarita Frozen 0,4 l",
+            "desc": "Lime, Kiwi, Maracuya oder Strawberry",
+            "price": "11,00"
+          },
+          {
+            "name": "Mexican Carajillo 0,3 l",
+            "desc": "Espresso & Licor 43",
+            "price": "11,00"
+          },
+          {
+            "name": "Cantarito 0,5 l",
+            "desc": "Tequila, Orange, Lime & Grapefruit Soda",
+            "price": "14,00"
+          },
+          {
+            "name": "Mezcalita 0,3 l",
+            "desc": "Mezcal, Ananas, Lime & Triple Sec",
+            "price": "11,00"
+          },
+          {
+            "name": "Paloma 0,4 l",
+            "desc": "Tequila, Lime & Grapefruit Soda",
+            "price": "11,00"
+          },
+          {
+            "name": "Michelada 0,5 l",
+            "desc": "Bier, Limettensaft, Salz & Gewürze",
+            "price": "8,50"
+          },
+          {
+            "name": "Horchata 0,4 l",
+            "desc": "Reismilch mit Mandel, Vanille und Zimt",
+            "price": "4,50"
+          },
+          {
+            "name": "Jamaica 0,4 l",
+            "desc": "Hibiskusblüten-Eistee",
+            "price": "4,50"
+          },
+          {
+            "name": "Mexikanisches Bier 0,33 l",
+            "desc": "",
+            "price": "4,50"
+          },
+          {
+            "name": "Tequila La Lucha 2 cl",
+            "desc": "",
+            "price": "3,90"
+          },
+          {
+            "name": "Mezcal 2 cl",
+            "desc": "",
+            "price": "4,50"
+          }
+        ]
+      }
+    ]
+  },
+  "logo": {
+    "value": "https://taqueriacantinalalucha.com/wp-content/uploads/2026/10/la-lucha-logo-nuevo.jpg",
+    "desc": "Luchador-Maske grün mit roten Blitzen im grünen Kreis, Schrift LA LUCHA grün mit Streifen, TAQUERÍA rot, auf Schwarz",
+    "source": "website"
+  },
+  "colours": {
+    "value": {
+      "black": "#000000",
+      "green": "#2BC83E",
+      "maskGreen": "#1E9E34",
+      "red": "#FF2A1F",
+      "maroon": "#7A0A0A",
+      "cream": "#F3E9D2"
+    },
+    "source": "logo (sampled by eye); menu PDF parchment + papel picado"
+  },
+  "photos": {
+    "source": "website (wp-content/uploads)",
+    "items": [
+      {
+        "file": "LaLucha-23.jpg",
+        "shows": "Tacos auf Stahl-Taco-Halter, Serape-Decke, Limette (hochkant)"
+      },
+      {
+        "file": "LaLucha-17.jpg",
+        "shows": "Cochinita-Tacos mit roten Zwiebeln auf gelbem Brett, Serape (hochkant)"
+      },
+      {
+        "file": "LaLucha-13.jpg",
+        "shows": "Gefaltete Tacos auf blauer Platte (hochkant)"
+      },
+      {
+        "file": "LaLucha-21.jpg",
+        "shows": "Taco-Mix auf Halter von oben (hochkant)"
+      },
+      {
+        "file": "LaLucha-8.jpg",
+        "shows": "Panierte Jalapeños im Körbchen (hochkant)"
+      },
+      {
+        "file": "LaLuchaHD-102.jpg",
+        "shows": "Gruppe stößt über vollem Tisch an, von oben (quer)"
+      },
+      {
+        "file": "LaLuchaHD-21.jpg",
+        "shows": "Tacos auf Zeitungspapier (quer)"
+      },
+      {
+        "file": "LaLuchaHD-98.jpg",
+        "shows": "Enchiladas mit Sour Cream (quer)"
+      },
+      {
+        "file": "about6.jpg",
+        "shows": "Aperol-artige Drinks mit Orange an der Bar, dunkel (quer)"
+      },
+      {
+        "file": "about8.jpg",
+        "shows": "Drinks mit Eis, Zimt, Sternanis, dunkel (quer)"
+      },
+      {
+        "file": "02-1000316256.jpg",
+        "shows": "Aktionsbild Happy Hour 8,90 € Margaritas (hochkant, mit Text)"
+      }
+    ]
+  }
+}
